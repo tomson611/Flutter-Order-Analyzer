@@ -1,0 +1,16 @@
+{ 
+  "api_base_url": "https://dummyjson.com",
+  "_api_base_url_description": "Base URL for the products API (DummyJSON)",
+  
+  "ai_api_key": "YOUR_GEMINI_API_KEY_HERE",
+  "_ai_api_key_description": "Your Google Gemini API key - get it from https://aistudio.google.com/app/apikey",
+  
+  "ai_model": "gemini-1.5-pro-latest",
+  "_ai_model_description": "Gemini model to use (e.g., gemini-1.5-pro-latest, gemini-2.0-flash-exp)",
+  
+  "ai_base_url": "https://generativelanguage.googleapis.com",
+  "_ai_base_url_description": "Google Generative Language API base URL (usually no need to change)",
+  
+  "ai_api_version": "v1",
+  "_ai_api_version_description": "API version (v1 is stable, v1beta for experimental features)"
+}
